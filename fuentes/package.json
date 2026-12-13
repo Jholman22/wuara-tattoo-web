@@ -1,0 +1,7 @@
+{
+  "name": "wuara-fuentes",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs", "fotos": "node agregar-fotos.mjs" },
+  "devDependencies": { "esbuild": "0.28.2", "purgecss": "9.1.0", "sharp": "^0.34.0" }
+}

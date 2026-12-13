@@ -1,0 +1,4 @@
+node_modules/
+fuentes/purged/
+.DS_Store
+Thumbs.db
